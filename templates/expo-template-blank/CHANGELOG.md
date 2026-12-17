@@ -1,5 +1,12 @@
 # expo-template-blank
 
+## 59.0.4
+
+### Patch Changes
+
+- Updated dependencies. ([#55716](https://github.com/expo/expo/pull/55716), [#55630](https://github.com/expo/expo/pull/55630))
+  - expo@59.0.4
+
 ## 59.0.3
 
 ### Patch Changes

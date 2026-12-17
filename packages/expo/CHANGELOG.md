@@ -1,5 +1,17 @@
 # Changelog
 
+## 59.0.4
+
+### Patch Changes
+
+- Updated `@react-native-async-storage/async-storage` to 2.2.1 in bundled native modules. ([#55716](https://github.com/expo/expo/pull/55716) by [@gabrieldonadel](https://github.com/gabrieldonadel))
+- Guard `window` access in `useDOMImperativeHandle` during server-side rendering. ([#55630](https://github.com/expo/expo/pull/55630) by [@gabrieldonadel](https://github.com/gabrieldonadel))
+- Updated dependencies. ([#55558](https://github.com/expo/expo/pull/55558), [#55653](https://github.com/expo/expo/pull/55653), [#55656](https://github.com/expo/expo/pull/55656), [#52466](https://github.com/expo/expo/pull/52466), [#55714](https://github.com/expo/expo/pull/55714))
+  - babel-preset-expo@59.0.4
+  - expo-file-system@59.0.3
+  - @expo/metro-config@59.0.4
+  - @expo/cli@59.0.4
+
 ## 59.0.3
 
 ### Patch Changes

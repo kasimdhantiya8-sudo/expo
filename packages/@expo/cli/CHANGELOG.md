@@ -1,5 +1,13 @@
 # Changelog
 
+## 59.0.4
+
+### Patch Changes
+
+- [iOS] Pass the app target to React Native's `setup-apple-spm.js` with `--product-name`, so Swift Package Manager setup no longer fails with "multiple application targets" in projects that have another application target, such as an App Clip. ([#55714](https://github.com/expo/expo/pull/55714) by [@mozzius](https://github.com/mozzius))
+- Updated dependencies. ([#52466](https://github.com/expo/expo/pull/52466))
+  - @expo/metro-config@59.0.4
+
 ## 59.0.3
 
 ### Patch Changes

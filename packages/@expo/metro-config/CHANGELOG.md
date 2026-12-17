@@ -1,5 +1,11 @@
 # Changelog
 
+## 59.0.4
+
+### Patch Changes
+
+- Recover when composing source maps whose later map has segments pointing at a source index outside its `sources`. ([#52466](https://github.com/expo/expo/pull/52466) by [@juliusmarminge](https://github.com/juliusmarminge))
+
 ## 59.0.3
 
 ### Patch Changes
